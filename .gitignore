@@ -27,3 +27,9 @@ data/
 
 # 报告文档（可能含学号姓名，公开仓库不纳入）
 *.docx
+
+# 仅本地保留：图示、绘图脚本、说明文档，不纳入提交
+LibrarySystem-ClassDiagram.*
+LibrarySystem-borrowFlow.*
+tools/
+README.md

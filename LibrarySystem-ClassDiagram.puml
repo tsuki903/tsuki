@@ -1,0 +1,144 @@
+@startuml
+' 图书馆借阅管理系统 类图
+' 渲染：PlantUML（VS Code PlantUML 插件 / plantuml.com / java -jar plantuml.jar）
+skinparam dpi 160
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam nodesep 20
+skinparam ranksep 32
+skinparam padding 2
+skinparam defaultFontSize 13
+skinparam defaultFontName "Microsoft YaHei"
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #33475B
+  ArrowColor #33475B
+  HeaderBackgroundColor #E9EFF7
+}
+hide empty members
+hide circle
+
+class "ConsoleApp\n界面层" as ConsoleApp {
+  - lib : Library
+  - current : Reader*
+  --
+  + run() : void
+  - adminLoop() : void
+  - borrowFlow() : void
+}
+
+class "Library\n业务与数据层" as Library {
+  - dataDir : string
+  - resources : vector<Resource*>
+  - readers : vector<Reader*>
+  - records : vector<BorrowRecord>
+  --
+  + loadAll() : bool
+  + borrowBook(id, isbn, msg) : bool
+  + returnBook(id, isbn, msg) : bool
+  + hasOverdue(id) : bool
+}
+
+abstract class "Resource\n馆藏资源（抽象基类）" as Resource {
+  # isbn, title, publisher : string
+  # price : double
+  # total, available : int
+  # intro : char*
+  --
+  + canBorrow() : bool
+  + takeOne() : void
+  + giveOne() : void
+  + hasDueDate() : bool
+  + {abstract} typeName() : string
+  + {abstract} showInfo(os) : void
+  + {abstract} serialize() : string
+  + {static} fromLine(line) : Resource*
+}
+
+class "Book\n一般图书" as Book {
+  - author : string
+  - pages : int
+  --
+  + showInfo(os) : void
+  + serialize() : string
+}
+
+class "Magazine\n杂志" as Magazine {
+  - issue : string
+  - cycle : string
+  --
+  + showInfo(os) : void
+  + serialize() : string
+}
+
+class "EBook\n电子资源" as EBook {
+  - format : string
+  - sizeMb : double
+  --
+  + canBorrow() : bool
+  + takeOne() : void
+  + hasDueDate() : bool
+  + supportsCopies() : bool
+}
+
+abstract class "Reader\n借阅人（抽象基类）" as Reader {
+  # id, name, dept : string
+  # password : string
+  # borrowed : vector<string>
+  --
+  + borrow(res, today, out) : BorrowResult
+  + giveBack(res) : bool
+  + isFull() : bool
+  + {abstract} typeName() : string
+  + {abstract} maxBorrow() : int
+  + {abstract} borrowDays() : int
+}
+
+class "Student\n学生" as Student {
+  - major : string
+  --
+  + maxBorrow() : int
+  + borrowDays() : int
+}
+
+class "Teacher\n教师" as Teacher {
+  - title : string
+  --
+  + maxBorrow() : int
+  + borrowDays() : int
+}
+
+class "BorrowRecord\n借阅流水（值对象）" as BorrowRecord {
+  - isbn : string
+  - readerId : string
+  - borrowDate, dueDate : Date
+  - returned, dueDateValid : bool
+  --
+  + isOverdue(today) : bool
+  + overdueDays(today) : int
+  + serialize() : string
+}
+
+ConsoleApp ..> Library : «use»
+
+Library *-- "1..*" Resource : 组合
+Library *-- "1..*" Reader : 组合
+Library *-- "0..*" BorrowRecord : 组合
+
+Resource <|-- Book
+Resource <|-- Magazine
+Resource <|-- EBook
+Reader <|-- Student
+Reader <|-- Teacher
+
+Reader ..> Resource : «use» borrow(Resource&)
+Reader ..> BorrowRecord : «use» 生成记录
+
+legend right
+  ＋ 公有    ＃ 保护    － 私有
+  *-- 组合    ..> 依赖    <|-- 公有继承
+  斜体方法名 = 纯虚函数（派生类必须实现）
+  下划线方法名 = 静态成员函数
+end legend
+
+@enduml
