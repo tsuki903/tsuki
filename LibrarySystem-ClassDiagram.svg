@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="1030" viewBox="0 0 1340 1030" font-family="'Consolas','Microsoft YaHei',monospace">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="670.0" y="26.0" font-size="15" fill="#233447" text-anchor="middle">图书馆借阅管理系统  类图（组合 · 依赖 · 继承 · 多态）</text>
+<line x1="230.0" y1="159.0" x2="458.0" y2="159.0" stroke="#33475B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polygon points="469.0,159.0 460.8,162.7 460.8,155.4" fill="#33475B"/>
+<text x="350.0" y="152.0" font-size="11" fill="#69788A" text-anchor="middle">调用业务接口</text>
+<path d="M567.2 304.0 V332.0 H247.8 V360.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="567.2,306.1 572.7,320.0 567.2,333.9 561.6,320.0" fill="#33475B" stroke="#33475B" stroke-width="1.3"/>
+<text x="579.2" y="324.0" font-size="11" fill="#69788A" text-anchor="start">1</text>
+<text x="257.8" y="352.0" font-size="11" fill="#69788A" text-anchor="start">1..n</text>
+<path d="M590.6 304.0 V332.0 H587.1 V360.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="590.6,306.1 596.1,320.0 590.6,333.9 585.0,320.0" fill="#33475B" stroke="#33475B" stroke-width="1.3"/>
+<text x="602.6" y="324.0" font-size="11" fill="#69788A" text-anchor="start">1</text>
+<text x="597.1" y="352.0" font-size="11" fill="#69788A" text-anchor="start">1..n</text>
+<path d="M628.4 304.0 V332.0 H1079.6 V360.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="628.4,306.1 634.0,320.0 628.4,333.9 622.9,320.0" fill="#33475B" stroke="#33475B" stroke-width="1.3"/>
+<text x="640.4" y="324.0" font-size="11" fill="#69788A" text-anchor="start">1</text>
+<text x="1089.6" y="352.0" font-size="11" fill="#69788A" text-anchor="start">1..n</text>
+<path d="M247.8 624.0 L135.0 750.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="135.0,750.0 128.8,760.0 141.2,760.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.3"/>
+<path d="M247.8 624.0 L395.0 750.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="395.0,750.0 388.8,760.0 401.2,760.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.3"/>
+<path d="M247.8 624.0 L664.9 750.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="664.9,750.0 658.7,760.0 671.1,760.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.3"/>
+<path d="M1079.6 606.0 L955.0 750.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="955.0,750.0 948.8,760.0 961.2,760.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.3"/>
+<path d="M1079.6 606.0 L1185.0 750.0" fill="none" stroke="#33475B" stroke-width="1.2"/>
+<polygon points="1185.0,750.0 1178.8,760.0 1191.2,760.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.3"/>
+<path d="M880.0 428.9 Q632.8 742.0 396.5 555.4" fill="none" stroke="#33475B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polygon points="386.5,555.4 394.7,551.7 394.7,559.0" fill="#33475B"/>
+<text x="632.8" y="714.0" font-size="11" fill="#69788A" text-anchor="middle">依赖：borrow(Resource&amp;) / giveBack(Resource&amp;)</text>
+<line x1="868.0" y1="410.4" x2="704.2" y2="410.4" stroke="#33475B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polygon points="705.2,410.4 713.5,406.7 713.5,414.1" fill="#33475B"/>
+<text x="792.1" y="403.4" font-size="11" fill="#69788A" text-anchor="middle">生成借阅记录</text>
+<rect x="36.0" y="928.0" width="620" height="72" rx="6" fill="#FAFBFD" stroke="#C9D5E3" stroke-width="1"/>
+<polygon points="48.0,942.0 56.0,936.0 64.0,942.0 56.0,948.0" fill="#33475B"/>
+<text x="70.0" y="946.0" font-size="11" fill="#69788A" text-anchor="start">组合：Library 内的三个容器随整体对象创建/销毁</text>
+<polygon points="56.0,956.0 48.0,966.0 64.0,966.0" fill="#FFFFFF" stroke="#33475B" stroke-width="1.2"/>
+<text x="70.0" y="966.0" font-size="11" fill="#69788A" text-anchor="start">继承：派生类 is-a 基类，基类指针可指向派生类对象</text>
+<line x1="44.0" y1="980.0" x2="68.0" y2="980.0" stroke="#33475B" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polygon points="68.0,980.0 61.0,977.0 61.0,983.0" fill="#33475B"/>
+<text x="76.0" y="984.0" font-size="11" fill="#69788A" text-anchor="start">依赖：形参用到另一个类的对象</text>
+<text x="364.0" y="984.0" font-size="11" fill="#69788A" text-anchor="start">斜体类名 = 抽象类（含纯虚函数）</text>
+<rect x="40.0" y="40.0" width="190.0" height="192.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M40.0 40.0 h182.0 a8 8 0 0 1 8 8 v26.0 h-190.0 z" fill="#E4ECF7"/>
+<line x1="40.0" y1="90.0" x2="230.0" y2="90.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="135.0" y="53.0" font-size="11" fill="#69788A" text-anchor="middle">«界面层»</text>
+<text x="135.0" y="79.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">ConsoleApp</text>
+<text x="54.0" y="107.0" font-size="12.5" fill="#1E2A38">-lib : Library</text>
+<text x="54.0" y="125.0" font-size="12.5" fill="#1E2A38">-current : Reader*</text>
+<line x1="46.0" y1="135.0" x2="224.0" y2="135.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="54.0" y="150.0" font-size="12.5" fill="#1E2A38">+run()</text>
+<text x="54.0" y="168.0" font-size="12.5" fill="#1E2A38">-adminLoop()</text>
+<text x="54.0" y="186.0" font-size="12.5" fill="#1E2A38">-readerLoop(Reader*)</text>
+<text x="54.0" y="204.0" font-size="12.5" fill="#1E2A38">-borrowFlow()</text>
+<text x="54.0" y="222.0" font-size="12.5" fill="#1E2A38">-returnFlow()</text>
+<rect x="470.0" y="40.0" width="241.1" height="264.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M470.0 40.0 h233.1 a8 8 0 0 1 8 8 v26.0 h-241.1 z" fill="#E4ECF7"/>
+<line x1="470.0" y1="90.0" x2="711.1" y2="90.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="590.6" y="53.0" font-size="11" fill="#69788A" text-anchor="middle">«图书馆 整体类»</text>
+<text x="590.6" y="79.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">Library</text>
+<text x="484.0" y="107.0" font-size="12.5" fill="#1E2A38">-resources : vector&lt;Resource*&gt;</text>
+<text x="484.0" y="125.0" font-size="12.5" fill="#1E2A38">-readers : vector&lt;Reader*&gt;</text>
+<text x="484.0" y="143.0" font-size="12.5" fill="#1E2A38">-records : vector&lt;BorrowRecord&gt;</text>
+<text x="484.0" y="161.0" font-size="12.5" fill="#1E2A38">-dataDir : string</text>
+<line x1="476.0" y1="171.0" x2="705.1" y2="171.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="484.0" y="186.0" font-size="12.5" fill="#1E2A38">+borrowBook(id, isbn) : bool</text>
+<text x="484.0" y="204.0" font-size="12.5" fill="#1E2A38">+returnBook(id, isbn) : bool</text>
+<text x="484.0" y="222.0" font-size="12.5" fill="#1E2A38">+addResource(Resource*) : bool</text>
+<text x="484.0" y="240.0" font-size="12.5" fill="#1E2A38">+removeResource(isbn) : bool</text>
+<text x="484.0" y="258.0" font-size="12.5" fill="#1E2A38">+addReader(Reader*) : bool</text>
+<text x="484.0" y="276.0" font-size="12.5" fill="#1E2A38">+loadAll() : bool</text>
+<text x="484.0" y="294.0" font-size="12.5" fill="#1E2A38">+saveResources() : void</text>
+<rect x="110.0" y="360.0" width="275.5" height="264.0" rx="8" ry="8" fill="#FFF6EA" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M110.0 360.0 h267.5 a8 8 0 0 1 8 8 v26.0 h-275.5 z" fill="#FFE3C2"/>
+<line x1="110.0" y1="410.0" x2="385.5" y2="410.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="247.8" y="373.0" font-size="11" fill="#69788A" text-anchor="middle">«抽象基类 馆藏资源»</text>
+<text x="247.8" y="399.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle" font-style="italic">Resource</text>
+<text x="124.0" y="427.0" font-size="12.5" fill="#1E2A38">#isbn, title, publisher : string</text>
+<text x="124.0" y="445.0" font-size="12.5" fill="#1E2A38">#price : double</text>
+<text x="124.0" y="463.0" font-size="12.5" fill="#1E2A38">#total, available : int</text>
+<text x="124.0" y="481.0" font-size="12.5" fill="#1E2A38">#intro : char*  (三法则)</text>
+<line x1="116.0" y1="491.0" x2="379.5" y2="491.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="124.0" y="506.0" font-size="12.5" fill="#1E2A38">+canBorrow() : bool   {virtual}</text>
+<text x="124.0" y="524.0" font-size="12.5" fill="#1E2A38">+takeOne() / giveOne()   {virtual}</text>
+<text x="124.0" y="542.0" font-size="12.5" fill="#1E2A38">+hasDueDate() : bool   {virtual}</text>
+<text x="124.0" y="560.0" font-size="12.5" fill="#1E2A38">+typeName() : string   {纯虚}</text>
+<text x="124.0" y="578.0" font-size="12.5" fill="#1E2A38">+showInfo(os)   {纯虚}</text>
+<text x="124.0" y="596.0" font-size="12.5" fill="#1E2A38">+serialize() : string   {纯虚}</text>
+<text x="124.0" y="614.0" font-size="12.5" fill="#1E2A38">+{static} fromLine(line) : Resource*</text>
+<rect x="470.0" y="360.0" width="234.3" height="210.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M470.0 360.0 h226.3 a8 8 0 0 1 8 8 v26.0 h-234.3 z" fill="#E4ECF7"/>
+<line x1="470.0" y1="410.0" x2="704.2" y2="410.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="587.1" y="373.0" font-size="11" fill="#69788A" text-anchor="middle">«借阅流水 值对象»</text>
+<text x="587.1" y="399.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">BorrowRecord</text>
+<text x="484.0" y="427.0" font-size="12.5" fill="#1E2A38">-isbn, readerId : string</text>
+<text x="484.0" y="445.0" font-size="12.5" fill="#1E2A38">-borrowDate, dueDate : Date</text>
+<text x="484.0" y="463.0" font-size="12.5" fill="#1E2A38">-returnDate : Date</text>
+<text x="484.0" y="481.0" font-size="12.5" fill="#1E2A38">-returned, dueDateValid : bool</text>
+<line x1="476.0" y1="491.0" x2="698.2" y2="491.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="484.0" y="506.0" font-size="12.5" fill="#1E2A38">+isOverdue(today) : bool</text>
+<text x="484.0" y="524.0" font-size="12.5" fill="#1E2A38">+overdueDays(today) : int</text>
+<text x="484.0" y="542.0" font-size="12.5" fill="#1E2A38">+markReturned(d : Date)</text>
+<text x="484.0" y="560.0" font-size="12.5" fill="#1E2A38">+serialize() : string</text>
+<rect x="880.0" y="360.0" width="399.3" height="246.0" rx="8" ry="8" fill="#FFF6EA" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M880.0 360.0 h391.3 a8 8 0 0 1 8 8 v26.0 h-399.3 z" fill="#FFE3C2"/>
+<line x1="880.0" y1="410.0" x2="1279.2" y2="410.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="1079.6" y="373.0" font-size="11" fill="#69788A" text-anchor="middle">«抽象基类 借阅人»</text>
+<text x="1079.6" y="399.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle" font-style="italic">Reader</text>
+<text x="894.0" y="427.0" font-size="12.5" fill="#1E2A38">#id, name, dept : string</text>
+<text x="894.0" y="445.0" font-size="12.5" fill="#1E2A38">#password : string</text>
+<text x="894.0" y="463.0" font-size="12.5" fill="#1E2A38">#borrowed : vector&lt;string&gt;</text>
+<line x1="886.0" y1="473.0" x2="1273.2" y2="473.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="894.0" y="488.0" font-size="12.5" fill="#1E2A38">+borrow(Resource&amp;, Date, BorrowRecord&amp;) : BorrowResult</text>
+<text x="894.0" y="506.0" font-size="12.5" fill="#1E2A38">+giveBack(Resource&amp;) : bool</text>
+<text x="894.0" y="524.0" font-size="12.5" fill="#1E2A38">+isFull() : bool</text>
+<text x="894.0" y="542.0" font-size="12.5" fill="#1E2A38">+remainingQuota() : int</text>
+<text x="894.0" y="560.0" font-size="12.5" fill="#1E2A38">+maxBorrow() : int   {纯虚}</text>
+<text x="894.0" y="578.0" font-size="12.5" fill="#1E2A38">+borrowDays() : int   {纯虚}</text>
+<text x="894.0" y="596.0" font-size="12.5" fill="#1E2A38">+typeName() : string   {纯虚}</text>
+<rect x="40.0" y="760.0" width="190.0" height="138.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M40.0 760.0 h182.0 a8 8 0 0 1 8 8 v26.0 h-190.0 z" fill="#E4ECF7"/>
+<line x1="40.0" y1="810.0" x2="230.0" y2="810.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="135.0" y="773.0" font-size="11" fill="#69788A" text-anchor="middle">«一般图书»</text>
+<text x="135.0" y="799.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">Book</text>
+<text x="54.0" y="827.0" font-size="12.5" fill="#1E2A38">-author : string</text>
+<text x="54.0" y="845.0" font-size="12.5" fill="#1E2A38">-pages : int</text>
+<line x1="46.0" y1="855.0" x2="224.0" y2="855.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="54.0" y="870.0" font-size="12.5" fill="#1E2A38">+showInfo(os)</text>
+<text x="54.0" y="888.0" font-size="12.5" fill="#1E2A38">+serialize() : string</text>
+<rect x="300.0" y="760.0" width="190.0" height="138.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M300.0 760.0 h182.0 a8 8 0 0 1 8 8 v26.0 h-190.0 z" fill="#E4ECF7"/>
+<line x1="300.0" y1="810.0" x2="490.0" y2="810.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="395.0" y="773.0" font-size="11" fill="#69788A" text-anchor="middle">«杂志»</text>
+<text x="395.0" y="799.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">Magazine</text>
+<text x="314.0" y="827.0" font-size="12.5" fill="#1E2A38">-issue : string</text>
+<text x="314.0" y="845.0" font-size="12.5" fill="#1E2A38">-cycle : string</text>
+<line x1="306.0" y1="855.0" x2="484.0" y2="855.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="314.0" y="870.0" font-size="12.5" fill="#1E2A38">+showInfo(os)</text>
+<text x="314.0" y="888.0" font-size="12.5" fill="#1E2A38">+serialize() : string</text>
+<rect x="560.0" y="760.0" width="209.9" height="156.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M560.0 760.0 h201.9 a8 8 0 0 1 8 8 v26.0 h-209.9 z" fill="#E4ECF7"/>
+<line x1="560.0" y1="810.0" x2="769.9" y2="810.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="664.9" y="773.0" font-size="11" fill="#69788A" text-anchor="middle">«电子资源»</text>
+<text x="664.9" y="799.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">EBook</text>
+<text x="574.0" y="827.0" font-size="12.5" fill="#1E2A38">-format : string</text>
+<text x="574.0" y="845.0" font-size="12.5" fill="#1E2A38">-sizeMb : double</text>
+<line x1="566.0" y1="855.0" x2="763.9" y2="855.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="574.0" y="870.0" font-size="12.5" fill="#1E2A38">+canBorrow() -&gt; 恒真</text>
+<text x="574.0" y="888.0" font-size="12.5" fill="#1E2A38">+takeOne()/giveOne() 空实现</text>
+<text x="574.0" y="906.0" font-size="12.5" fill="#1E2A38">+hasDueDate() -&gt; false</text>
+<rect x="860.0" y="760.0" width="190.0" height="120.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M860.0 760.0 h182.0 a8 8 0 0 1 8 8 v26.0 h-190.0 z" fill="#E4ECF7"/>
+<line x1="860.0" y1="810.0" x2="1050.0" y2="810.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="955.0" y="773.0" font-size="11" fill="#69788A" text-anchor="middle">«学生»</text>
+<text x="955.0" y="799.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">Student</text>
+<text x="874.0" y="827.0" font-size="12.5" fill="#1E2A38">-major : string</text>
+<line x1="866.0" y1="837.0" x2="1044.0" y2="837.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="874.0" y="852.0" font-size="12.5" fill="#1E2A38">+maxBorrow() = 5</text>
+<text x="874.0" y="870.0" font-size="12.5" fill="#1E2A38">+borrowDays() = 30</text>
+<rect x="1090.0" y="760.0" width="190.0" height="120.0" rx="8" ry="8" fill="#F7F9FC" stroke="#3B5472" stroke-width="1.3"/>
+<path d="M1090.0 760.0 h182.0 a8 8 0 0 1 8 8 v26.0 h-190.0 z" fill="#E4ECF7"/>
+<line x1="1090.0" y1="810.0" x2="1280.0" y2="810.0" stroke="#3B5472" stroke-width="1.1"/>
+<text x="1185.0" y="773.0" font-size="11" fill="#69788A" text-anchor="middle">«教师»</text>
+<text x="1185.0" y="799.0" font-size="15" font-weight="bold" fill="#1E2A38" text-anchor="middle">Teacher</text>
+<text x="1104.0" y="827.0" font-size="12.5" fill="#1E2A38">-title : string</text>
+<line x1="1096.0" y1="837.0" x2="1274.0" y2="837.0" stroke="#69788A" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="1104.0" y="852.0" font-size="12.5" fill="#1E2A38">+maxBorrow() = 10</text>
+<text x="1104.0" y="870.0" font-size="12.5" fill="#1E2A38">+borrowDays() = 60</text>
+</svg>

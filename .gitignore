@@ -1,69 +1,29 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
+# 构建产物
 build/
-Build/
-build-*/
+x64/
+Debug/
+Release/
+.vs/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.tlog
+*.iobj
+*.ipdb
+*.lastbuildstate
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
+# Visual Studio 本地用户配置
+*.user
+*.suo
+*.sdf
+*.VC.db
 
-# Temporary files
-*.tmp
-*.log
-*.bak
-*.swp
+# 运行时数据（程序启动时自动创建并生成演示数据）
+data/
 
-# vcpkg
-vcpkg_installed/
+# 生成物
+*.html
 
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# 报告文档（可能含学号姓名，公开仓库不纳入）
+*.docx

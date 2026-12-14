@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="book">
+      <UniqueIdentifier>{13A1B001-0001-4B10-9C01-000000000001}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="reader">
+      <UniqueIdentifier>{13A1B001-0002-4B10-9C02-000000000002}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="library">
+      <UniqueIdentifier>{13A1B001-0003-4B10-9C03-000000000003}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="main">
+      <UniqueIdentifier>{13A1B001-0004-4B10-9C04-000000000004}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\book\Resource.h">
+      <Filter>book</Filter>
+    </ClInclude>
+    <ClInclude Include="include\book\Book.h">
+      <Filter>book</Filter>
+    </ClInclude>
+    <ClInclude Include="include\book\Magazine.h">
+      <Filter>book</Filter>
+    </ClInclude>
+    <ClInclude Include="include\book\EBook.h">
+      <Filter>book</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reader\Reader.h">
+      <Filter>reader</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reader\Student.h">
+      <Filter>reader</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reader\Teacher.h">
+      <Filter>reader</Filter>
+    </ClInclude>
+    <ClInclude Include="include\reader\BorrowRecord.h">
+      <Filter>reader</Filter>
+    </ClInclude>
+    <ClInclude Include="include\library\Common.h">
+      <Filter>library</Filter>
+    </ClInclude>
+    <ClInclude Include="include\library\Library.h">
+      <Filter>library</Filter>
+    </ClInclude>
+    <ClInclude Include="include\library\ConsoleApp.h">
+      <Filter>library</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\book\Resource.cpp">
+      <Filter>book</Filter>
+    </ClCompile>
+    <ClCompile Include="src\book\Book.cpp">
+      <Filter>book</Filter>
+    </ClCompile>
+    <ClCompile Include="src\book\Magazine.cpp">
+      <Filter>book</Filter>
+    </ClCompile>
+    <ClCompile Include="src\book\EBook.cpp">
+      <Filter>book</Filter>
+    </ClCompile>
+    <ClCompile Include="src\reader\Reader.cpp">
+      <Filter>reader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\reader\Student.cpp">
+      <Filter>reader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\reader\Teacher.cpp">
+      <Filter>reader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\reader\BorrowRecord.cpp">
+      <Filter>reader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\library\Common.cpp">
+      <Filter>library</Filter>
+    </ClCompile>
+    <ClCompile Include="src\library\Library.cpp">
+      <Filter>library</Filter>
+    </ClCompile>
+    <ClCompile Include="src\library\ConsoleApp.cpp">
+      <Filter>library</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>main</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
